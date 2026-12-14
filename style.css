@@ -2,11 +2,16 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 body {
-    background-color: #12121a;
+    background-color: #141216;
+    background-image:
+        radial-gradient(rgba(56, 163, 165, 0.08) 1px, transparent 1px),
+        radial-gradient(rgba(255, 255, 255, 0.04) 1px, #141216 1px);
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
     color: #ffffff;
     min-height: 100vh;
     display: flex;
@@ -22,43 +27,99 @@ body {
 }
 
 .avatar {
-    width: 180px;
-    height: 180px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
-    object-fit: contain;
-    margin-bottom: 15px;
+    object-fit: cover;
+    margin-bottom: 16px;
 }
 
 h1 {
-  font family; 'Paifico', 'Great Vibes', cursive;
-  font-size: 34px;
-  font-weight: normal;
-  margin-bottom: 8px;
+    font-family: 'Pacifico', cursive;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 8px;
 }
 
 .bio {
-  font-size: 15px;
-  color: #b3b3cc;
-  margin-bottom: 25px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #b3b3cc;
+    margin-bottom: 24px;
 }
 
 .enlaces {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
 }
 
 .boton {
-  background-color: #252538;
-  color: #ffffff;
-  text-decoration: none;
-  padding: 15px;
-  border-radius: 10px;
-  font-weight: bold;
-  transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    text-align: center;
+    background-color: #252538;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: background-color 0.25s ease, transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
+.boton i {
+    font-size: 18px;
+    line-height: 1;
+}
 .boton:hover {
-  background-color: #6c63ff;
-  transform: scale(1.03);
+    transform: translateY(-2px);
+}
+
+/* 1. Catálogo: turquesa / verde agua (combina con el borde del logo) */
+.btn-catalogo {
+    background-color: #1f6f78;
+    border-color: #38a3a5;
+}
+
+.btn-catalogo:hover {
+    background-color: #2a8c96;
+    box-shadow: 0 6px 18px rgba(56, 163, 165, 0.28);
+}
+
+/* 2. WhatsApp / Cotizar diseño: verde WhatsApp */
+.btn-whatsapp {
+    background-color: #1b6b3e;
+    border-color: #25d366;
+}
+
+.btn-whatsapp:hover {
+    background-color: #22884f;
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.25);
+}
+
+/* 3. Instagram: tono rosa/magenta inspirada en Instagram */
+.btn-instagram {
+    background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 55%, #fcb045 100%);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn-instagram:hover {
+    filter: brightness(1.08);
+    box-shadow: 0 6px 18px rgba(253, 29, 29, 0.28);
+}
+
+/* 4. TikTok: gris oscuro con acento cian/coral */
+.btn-tiktok {
+    background-color: #1d1f2b;
+    border-color: #25f4ee;
+}
+
+.btn-tiktok:hover {
+    background-color: #26293a;
+    border-color: #fe2c55;
+    box-shadow: 0 6px 18px rgba(37, 244, 238, 0.2);
 }
