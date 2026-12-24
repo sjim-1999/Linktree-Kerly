@@ -2,56 +2,62 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 body {
-    background-color: #141216;
-    background-image:
-        radial-gradient(rgba(56, 163, 165, 0.08) 1px, transparent 1px),
-        radial-gradient(rgba(255, 255, 255, 0.04) 1px, #141216 1px);
-    background-size: 24px 24px;
-    background-position: 0 0, 12px 12px;
-    color: #ffffff;
-    min-height: 100vh;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f1ea;
+    background-image: url("img/FondoLinktree.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #2f3e3b;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    padding: clamp(20px, 5vw, 44px) clamp(16px, 5vw, 28px);
 }
 
 .container {
     width: 100%;
-    max-width: 400px;
+    max-width: 420px;
     text-align: center;
 }
 
 .avatar {
-    width: 200px;
-    height: 200px;
+    width: clamp(135px, 36vw, 185px);
+    height: clamp(135px, 36vw, 185px);
+    aspect-ratio: 1 / 1;
     border-radius: 50%;
     object-fit: cover;
-    margin-bottom: 16px;
+    margin-bottom: clamp(14px, 3vw, 18px);
+    background-color: #ffffff;
+    border: 4px solid #87a89f;
+    box-shadow: 0 10px 24px rgba(47, 62, 59, 0.16);
 }
 
 h1 {
     font-family: 'Pacifico', cursive;
-    font-size: 32px;
+    font-size: clamp(28px, 7vw, 38px);
     font-weight: normal;
+    line-height: 1.2;
     margin-bottom: 8px;
+    color: #2b524c;
 }
 
 .bio {
-    font-size: 14px;
-    line-height: 1.5;
-    color: #b3b3cc;
-    margin-bottom: 24px;
+    font-size: clamp(14px, 3.8vw, 15.5px);
+    line-height: 1.55;
+    margin-bottom: clamp(20px, 4.5vw, 26px);
+    color: #3a4a47;
 }
 
 .enlaces {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: clamp(11px, 2.8vw, 14px);
 }
 
 .boton {
@@ -60,66 +66,184 @@ h1 {
     justify-content: center;
     gap: 10px;
     width: 100%;
+    min-height: 52px;
     text-align: center;
     background-color: #252538;
     color: #ffffff;
     text-decoration: none;
-    padding: 15px 18px;
-    border-radius: 10px;
-    font-weight: bold;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    transition: background-color 0.25s ease, transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    padding: clamp(13px, 3.2vw, 15px) 18px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: clamp(14.5px, 3.9vw, 16px);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.boton i {
-    font-size: 18px;
-    line-height: 1;
-}
-.boton:hover {
-    transform: translateY(-2px);
+body {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f1ea;
+    background-image: url("img/FondoLinktree.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #2f3836;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(20px, 5vw, 44px) clamp(16px, 5vw, 28px);
 }
 
-/* 1. Catálogo: turquesa / verde agua (combina con el borde del logo) */
+.container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.avatar {
+    width: clamp(135px, 36vw, 185px);
+    height: clamp(135px, 36vw, 185px);
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: clamp(14px, 3vw, 18px);
+    background-color: #ffffff;
+    border: 4px solid #7da196;
+    box-shadow: 0 10px 24px rgba(47, 62, 59, 0.16);
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(30px, 7.5vw, 40px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: #2c554f;
+}
+
+.bio {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+    font-size: clamp(15px, 4vw, 17px);
+    font-weight: 500;
+    line-height: 1.45;
+    margin-bottom: clamp(22px, 5vw, 28px);
+    color: #2f3836;
+}
+
+.enlaces {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(12px, 3vw, 16px);
+}
+
+.boton {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 54px;
+    text-align: center;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 14px;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+    font-size: clamp(16px, 4.2vw, 18px);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+/* 1. Catálogo */
 .btn-catalogo {
-    background-color: #1f6f78;
-    border-color: #38a3a5;
+    background-color: #1c6773;
+    box-shadow: 0 6px 14px rgba(28, 103, 115, 0.22);
 }
 
 .btn-catalogo:hover {
-    background-color: #2a8c96;
-    box-shadow: 0 6px 18px rgba(56, 163, 165, 0.28);
+    background-color: #227987;
+    box-shadow: 0 10px 20px rgba(28, 103, 115, 0.3);
 }
 
-/* 2. WhatsApp / Cotizar diseño: verde WhatsApp */
+/* 2. WhatsApp */
 .btn-whatsapp {
-    background-color: #1b6b3e;
-    border-color: #25d366;
+    background-color: #1e6b3f;
+    box-shadow: 0 6px 14px rgba(30, 107, 63, 0.22);
 }
 
 .btn-whatsapp:hover {
-    background-color: #22884f;
-    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.25);
+    background-color: #257e4b;
+    box-shadow: 0 10px 20px rgba(30, 107, 63, 0.3);
 }
 
-/* 3. Instagram: tono rosa/magenta inspirada en Instagram */
+/* 3. Instagram */
 .btn-instagram {
-    background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 55%, #fcb045 100%);
-    border-color: rgba(255, 255, 255, 0.2);
+    background: linear-gradient(90deg, #7b2cbf 0%, #c92a6d 52%, #f77737 100%);
+    box-shadow: 0 6px 16px rgba(201, 42, 109, 0.24);
 }
 
 .btn-instagram:hover {
-    filter: brightness(1.08);
-    box-shadow: 0 6px 18px rgba(253, 29, 29, 0.28);
+    filter: brightness(1.06);
+    box-shadow: 0 10px 22px rgba(201, 42, 109, 0.34);
 }
 
-/* 4. TikTok: gris oscuro con acento cian/coral */
+/* 4. TikTok */
 .btn-tiktok {
-    background-color: #1d1f2b;
-    border-color: #25f4ee;
+    background-color: #141720;
+    box-shadow:
+        -4px 5px 0 #25f4ee,
+        4px 5px 0 #fe2c55,
+        0 10px 18px rgba(20, 23, 32, 0.28);
 }
 
 .btn-tiktok:hover {
-    background-color: #26293a;
-    border-color: #fe2c55;
-    box-shadow: 0 6px 18px rgba(37, 244, 238, 0.2);
+    transform: translateY(-2px);
+    box-shadow:
+        -5px 7px 0 #25f4ee,
+        5px 7px 0 #fe2c55,
+        0 14px 22px rgba(20, 23, 32, 0.34);
+}
+
+.btn-tiktok:active {
+    transform: translateY(0);
+    box-shadow:
+        -3px 3px 0 #25f4ee,
+        3px 3px 0 #fe2c55;
+}
+
+@media (max-width: 600px) {
+    body {
+        background-attachment: scroll;
+        background-position: center top;
+        align-items: flex-start;
+        padding-top: 28px;
+        padding-bottom: 40px;
+    }
+
+    .container {
+        max-width: 370px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .boton,
+    .btn-tiktok {
+        transition: none;
+    }
+
+    .boton:hover,
+    .boton:active,
+    .btn-tiktok:hover,
+    .btn-tiktok:active {
+        transform: none;
+    }
 }
